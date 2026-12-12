@@ -1,30 +1,31 @@
-# Aurelia Dental Studio — Website Project
+# Aurelia Dental Studio — Redesigned Website
 
-A responsive, multi-page dental clinic website concept built with **HTML, CSS and vanilla JavaScript**. It is suitable for static hosting with GitHub Pages.
+A complete multi-page dental clinic website concept built with plain HTML, CSS and vanilla JavaScript. It is ready for GitHub Pages and does not require a backend, build tool or database.
 
-## Pages included
+## Pages
 
-- `index.html` — homepage and service overview
-- `about.html` — clinic story, values and FAQs
-- `services.html` — six dental service categories
-- `team.html` — team profile layout with fictional sample profiles
-- `contact.html` — sample location, contact details and opening hours (no contact form)
+- `index.html` — editorial homepage
+- `about.html` — studio story and values
+- `services.html` — service categories and treatment information
+- `team.html` — people and example team roles
+- `contact.html` — sample location, contact details and hours (no form)
 - `404.html` — custom not-found page
 
 ## Features
 
-- Responsive desktop, tablet and mobile layouts
-- Sticky navigation and mobile menu
-- Current-page navigation state
-- Scroll reveal effects with reduced-motion support
-- FAQ accordions using native HTML details elements
-- Click-to-call, email and map-area links
-- Custom SVG brand mark and original illustration assets
-- No backend, database, booking system or contact form
+- Responsive layouts for desktop, tablet and mobile
+- Glass-effect sticky header that becomes more defined while scrolling
+- Rounded pill buttons and understated hover states
+- Mobile navigation with keyboard Escape support
+- Accessible skip link, focus states and reduced-motion support
+- Scroll reveal effects that respect reduced-motion preferences
+- Custom local SVG brand mark and favicon
+- No appointment booking, contact forms, backend or database
+- Relative internal links; suitable for GitHub Pages project sites
 
 ## Preview locally
 
-You can open `index.html` directly in a browser. For a local server, open a terminal in this folder and run:
+Open `index.html` directly in a browser, or run a simple local server from this folder:
 
 ```bash
 python -m http.server 8000
@@ -32,29 +33,35 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-## Publish with GitHub Pages
+## Publish / update on GitHub Pages
 
-1. Create a new GitHub repository.
-2. Extract this ZIP and upload the contents of the `aurelia-dental` folder to the repository root (the `index.html` file should be at the root, not inside another nested folder).
-3. Open the repository's **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)` folder, then save.
-6. After GitHub Pages publishes the site, open the URL shown in the Pages settings.
+1. Download and extract the ZIP.
+2. Open the extracted project folder.
+3. Upload the **contents** of this folder to the root of your existing `aurelia-dental-website` repository. Do not upload only the ZIP.
+4. Keep the existing `.github/workflows` folder in your GitHub repository if you already created the Static HTML Pages workflow. This ZIP does not replace that workflow.
+5. Commit the changes to the `main` branch. The existing GitHub Actions workflow should publish the updated site automatically.
 
-All page links are relative, so the site works from a GitHub Pages project URL as well as a custom domain.
+The homepage file `index.html` must remain at the repository root.
 
-## Replace before using for a real clinic
+## Photography and external assets
 
-This is a demonstration website. **Aurelia Dental Studio**, the team names, roles, sample address, telephone number, email address and opening hours are placeholders. Update them with the clinic's real, verified and approved information before publishing as a real clinic website. In particular:
+The photographs are loaded from Pexels image URLs, so they require an internet connection. The site code, styles, scripts and logo assets are included in this ZIP. Google Fonts are also loaded online, with system font fallbacks.
 
-- Replace the sample clinic brand and logo if needed.
-- Replace sample contact details in the footer and `contact.html`.
-- Replace fictional staff profiles with verified biographies and approved photos.
-- Confirm the actual services, hours and location.
-- Review all clinical wording with a qualified dental professional.
+Photo sources used in the design (free Pexels photo pages):
 
-The site uses Google Fonts when an internet connection is available; system sans-serif fallbacks are included. There are no remote stock-photo dependencies: the decorative clinic scenes and logo are local SVG assets.
+- Marc Chemla — [Dental office reception](https://www.pexels.com/photo/modern-dental-office-in-beverly-hills-reception-area-38055772/)
+- Andrea Piacquadio — [Dental professionals treating a patient](https://www.pexels.com/photo/dentists-treating-teeth-of-patient-in-modern-clinic-3881290/)
+- Andrea Piacquadio — [Female dentist and patient](https://www.pexels.com/photo/female-dentist-treating-her-patient-3881325/)
+- Gustavo Fring — [Dentist discussing a tooth model with a patient](https://www.pexels.com/photo/dentist-and-patient-4971498/)
+- Emeric Kalil — [Dental office interior](https://www.pexels.com/photo/interior-of-a-dentist-office-7422520/)
+- Tima Miroshnichenko — [Dentist consulting with a patient](https://www.pexels.com/photo/a-dentist-talking-to-her-patient-5355703/)
+- Pavel Danilyuk — [Dental professionals discussing patient images](https://www.pexels.com/photo/dentist-sitting-and-working-6812510/)
+- Kampus Production — [Smiling portrait](https://www.pexels.com/photo/portrait-of-a-woman-smiling-8171191/)
 
-## Visual refresh
+Photographs are illustrative stock photography and do not depict actual Aurelia employees or patients.
 
-The interface includes a glass-style sticky header that becomes more opaque and softly shadowed while scrolling, pill-shaped primary buttons, refined spacing, rounded content cards, and updated hover/focus states. These refinements are in `assets/css/refresh.css`, which is loaded after the base stylesheet on every page.
+## Replace before real-world use
+
+Aurelia Dental Studio is a fictional demonstration brand. Replace all sample address, telephone, email and opening-hour details with verified clinic information. The team page intentionally uses roles rather than invented employee names or qualifications. Replace these with approved biographies and real staff photographs. Review all clinical wording and service descriptions with a qualified dental professional.
+
+The content is for website demonstration only, not medical advice.

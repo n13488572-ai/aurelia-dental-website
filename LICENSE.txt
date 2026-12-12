@@ -1,3 +1,3 @@
-This project was created as a custom demonstration website for the user.
-You may modify and use the source files for your own project or portfolio.
-The fictional clinic identity and sample profile content are placeholders and do not represent a real dental practice.
+Website source code and original brand assets: provided for this demonstration project.
+
+Photographs used in the site are credited to their respective photographers on Pexels and remain subject to the Pexels licence. See README.md for photo sources.
